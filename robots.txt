@@ -1,0 +1,9 @@
+Disallow: /wp-login.php
+Disallow: /wp-register.php
+
+Sitemap: https://airdome.com/sitemap_index.xml
+Sitemap: https://airdome.com/page-sitemap.xml
+Sitemap: https://airdome.com/product-sitemap.xml
+Sitemap: https://airdome.com/project-sitemap.xml
+Sitemap: https://airdome.com/testimonial-sitemap.xml
+Sitemap: https://airdome.com/faq-sitemap.xml
